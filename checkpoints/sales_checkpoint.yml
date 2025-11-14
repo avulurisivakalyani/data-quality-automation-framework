@@ -1,0 +1,3 @@
+checkpoint_name: sales_data_checkpoint
+data_asset: sales_data
+expectation_suite: sales_expectations

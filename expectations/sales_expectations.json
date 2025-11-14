@@ -1,0 +1,4 @@
+{
+  "expect_table_row_count_to_be_greater_than": 0,
+  "expect_column_values_to_not_be_null": ["sales_id", "customer_id", "quantity"]
+}
